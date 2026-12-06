@@ -8,6 +8,6 @@ A one-sentence restaurant review from a diner who just ate on the Moon: the $38,
 
 ## Entry
 
-> The $38,000 tasting menu floated off my plate in the low gravity, the waiter charged extra for the crater view, and the soup course never came back, so come for the Earthrise and eat before you board.
+> The $38,000 tasting menu floated off my plate in the low gravity, the waiter slapped a $4,000 surcharge on the crater view, and the soup course never came back, so eat before you board: the Earthrise is the only course that arrives.
 
 Running `main.ts` writes this single sentence (1–240 characters) to `$MAKEFUN_OUTPUT_DIR/entry.txt`.
